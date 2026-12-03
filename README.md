@@ -11,7 +11,7 @@ Claude Code driving a SECO Clea 2.0 fleet through Clea's MCP server.
    echo "CLEA_MCP_TOKEN=<token>" > .env
    ```
 
-   Set `CLEA_MCP_URL` in `.env` too if your instance isn't `cluster-worklab::viktorfarcic`. The console shows the URL under **Agentic AI → Integrations & MCP**.
+   The URL in `.mcp.json` is for the `cluster-worklab::viktorfarcic` instance. Replace it with yours from **Agentic AI → Integrations & MCP**.
 
 3. Start Claude Code with the token in the environment:
 
