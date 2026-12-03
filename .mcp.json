@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "clea": {
+      "type": "http",
+      "url": "${CLEA_MCP_URL:-https://worklab.service.clea.cloud/api/mcp/cluster-worklab::viktorfarcic}",
+      "headers": {
+        "Authorization": "Bearer ${CLEA_MCP_TOKEN}"
+      }
+    }
+  }
+}
