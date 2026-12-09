@@ -1,0 +1,18 @@
+astarte_library = "astarte-device-sdk"
+interfaces_directory = "/usr/share/edgehog/astarte-interfaces/"
+store_directory = "/var/lib/edgehog/"
+download_directory = "/var/tmp/edgehog-updates/"
+
+[astarte_device_sdk]
+realm = "[YOUR_REALM]"
+device_id = "[DEVICE_ID_FROM_THE_CONSOLE]"
+pairing_url = "https://data-orchestrator.[YOUR_INSTANCE_DOMAIN]/pairing"
+credentials_secret = "[CREDENTIALS_SECRET_FROM_THE_CONSOLE]"
+
+[containers]
+required = false
+
+[[telemetry_config]]
+interface_name = "io.edgehog.devicemanager.SystemStatus"
+enabled = true
+period = 60
