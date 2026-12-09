@@ -1,2 +1,6 @@
 .env
 config.toml
+.captures/
+fleet/rauc/key.pem
+.fleet/
+fleet/build.log

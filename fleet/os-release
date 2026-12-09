@@ -1,0 +1,4 @@
+ID=clea-vdev
+NAME="Clea virtual device"
+IMAGE_ID=clea-vdev
+IMAGE_VERSION=1.0.0
